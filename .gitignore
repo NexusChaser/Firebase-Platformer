@@ -77,3 +77,7 @@ crashlytics-build.properties
 /[Aa]ssets/Firebase/
 /[Aa]ssets/Parse/
 /[Aa]ssets/Plugins/
+# Configuracion de Firebase (no subir)
+google-services*.json
+google-services*.json.meta
+GoogleService-Info*.plist
